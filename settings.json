@@ -7,8 +7,8 @@
   },
   "server": {
     "ip": "PinsanServer-Ix9I.aternos.me",
-    "port": 19132,
-    "version": "",
+    "port": 50849,
+    "version": "26.4.1",
     "try-creative": false
   },
   "position": {
