@@ -74,7 +74,7 @@
   },
   "discord": {
     "enabled": false,
-    "webhookUrl": "YOUR_DISCORD_WEBHOOK_URL_HERE",
+    "webhookUrl": "https://discord.com/api/webhooks/1586409473159860366/F12A2_8TWGsQc7oKXuq6tWkdnYOnafCw4vbNXrWfIXmRHH6ArKhHw2KVnFJ1e1CcP6jT",
     "events": {
       "connect": true,
       "disconnect": true,
